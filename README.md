@@ -15,6 +15,8 @@ It is general legal information, not legal advice. Check the cited statutes and 
 
 **Claude (claude.ai, desktop):** add a custom connector named "Custody Law by Coparley" with the address `https://coparley.com/mcp` ([steps](https://coparley.com/guide/professionals/how-do-i-use-the-custody-pages-in-claude/)).
 
+**Any MCP client:** the server is listed in the [MCP Registry](https://registry.modelcontextprotocol.io) as `io.github.coparley/custody-law`, at `https://coparley.com/mcp` (streamable HTTP, no sign-in).
+
 **Other agents (skill only):**
 
 ```
@@ -33,6 +35,7 @@ The agent fetches the `schedules` page for each state and sets them side by side
 
 - `skills/custody-law/SKILL.md`: the states, topics, page addresses and the rules for answering (only from the pages, conditions kept, every statement cited, no advice on how to win).
 - `.mcp.json`: the connector at `https://coparley.com/mcp`, public and read-only, no sign-in.
+- `server.json`: the MCP Registry entry, published by `.github/workflows/publish-mcp.yml` when a `v*` tag is pushed (the tag must match the version in `server.json` and `plugin.json`).
 - No copy of the pages: they are read live, so a corrected page is current the same minute.
 
 ## Privacy
