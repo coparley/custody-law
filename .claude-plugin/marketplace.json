@@ -1,0 +1,15 @@
+{
+  "name": "coparley",
+  "description": "Coparley's plugins: US child custody law for all 50 states.",
+  "owner": {
+    "name": "Coparley",
+    "email": "hello@coparley.com"
+  },
+  "plugins": [
+    {
+      "name": "custody-law",
+      "source": "./",
+      "description": "US child custody law for all 50 states, from checked pages that cite each statute."
+    }
+  ]
+}

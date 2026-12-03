@@ -1,0 +1,25 @@
+{
+  "name": "custody-law",
+  "version": "1.0.0",
+  "description": "US child custody law for all 50 states: answers from checked pages that cite each statute and the date each page was last checked. Adds the custody-law connector and a skill with the rules for answering.",
+  "author": {
+    "name": "Coparley",
+    "email": "hello@coparley.com",
+    "url": "https://coparley.com"
+  },
+  "homepage": "https://coparley.com/guide/professionals/how-do-i-use-the-custody-pages-in-claude/",
+  "privacyPolicyUrl": "https://coparley.com/privacy/",
+  "repository": "https://github.com/coparley/custody-law",
+  "license": "MIT",
+  "keywords": [
+    "child custody",
+    "family law",
+    "parenting plan",
+    "visitation",
+    "relocation",
+    "child support",
+    "50 states",
+    "legal research"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}

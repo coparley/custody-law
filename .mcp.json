@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "custody-law": { "type": "http", "url": "https://coparley.com/mcp" }
+  }
+}
